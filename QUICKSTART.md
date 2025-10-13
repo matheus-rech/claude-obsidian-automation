@@ -20,6 +20,7 @@ Your note appears instantly in Obsidian with proper structure, tags, and empty s
 
 ✅ **Node.js installed** (check: `node --version`)  
 ✅ **Claude Desktop app** (not web version)  
+✅ **Claude Pro Subscription**
 ✅ **Obsidian with an existing vault**  
 
 Missing any? [Full setup guide here](README.md#prerequisites)
